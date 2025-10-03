@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #00808C;
+  --color-secondary: #044366;
+  --color-light: #F0F0EE;
+  --color-text-primary: #044366;
+  --color-text-secondary: #7B93A3;
+  --color-white: #ffffff;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-light);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button {
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+input {
+  font-family: 'Poppins', sans-serif;
+  border: none;
+  outline: none;
+}
+
+input:focus {
+  outline: none;
+}
