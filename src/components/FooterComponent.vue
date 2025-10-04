@@ -14,13 +14,13 @@
 
         <div class="footer-section">
           <h4 class="footer-heading">Contacto</h4>
-          <p class="footer-text">info@bookquoter.com</p>
+          <p class="footer-text">info@bunkerdelibrosshop</p>
           <p class="footer-text">+57 316 231 7231</p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-copyright">© 2025 BookQuoter. Todos los derechos reservados.</p>
+        <p class="footer-copyright">© 2025 Bunker de libros. Todos los derechos reservados.</p>
         <p class="footer-design">
           Diseñado por: <a href="https://oswal.com.co/" target="_blank" class="footer-link">oswal.com.co</a>
         </p>
