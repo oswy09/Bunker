@@ -4,9 +4,9 @@
       <div class="container">
         <div class="header-content">
           <div class="logo-section">
-            <img 
-              src="https://res.cloudinary.com/ddqbnr9vo/image/upload/v1759534975/imagotipo-bunkerdelibros-rgb-negativo_ugbcbq.png" 
-              alt="Bunker de Libros" 
+            <img
+              src="https://res.cloudinary.com/ddqbnr9vo/image/upload/v1759534975/imagotipo-bunkerdelibros-rgb-negativo_ugbcbq.png"
+              alt="Bunker de Libros"
               class="logo"
             />
           </div>
@@ -31,7 +31,7 @@
         <div class="content-grid">
           <div class="results-section">
             <div v-if="!hasSearched" class="welcome-state">
-              <img 
+              <img
                 src="https://res.cloudinary.com/ddqbnr9vo/image/upload/v1759532207/busqueda-libro_ytghqw.gif"
                 alt="Búsqueda de libros"
                 class="welcome-gif"
@@ -365,21 +365,21 @@ const sendToWhatsApp = () => {
   .header {
     padding: 24px 0;
   }
-  
+
   .header-content {
     flex-direction: column;
     text-align: center;
     gap: 16px;
   }
-  
+
   .logo {
     height: 60px;
   }
-  
+
   .title-section {
     text-align: center;
   }
-  
+
   .main-title {
     font-size: 32px;
   }

@@ -57,7 +57,7 @@
           </div>
         </div>
       </div>
-      
+
       <div class="whatsapp-button-wrapper">
         <button @click="sendToWhatsApp" class="whatsapp-button">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">

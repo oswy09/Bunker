@@ -23,9 +23,9 @@
     </div>
     <div class="book-info">
       <div v-if="getBookCategories().length > 0" class="book-categories">
-        <span 
-          v-for="category in getBookCategories()" 
-          :key="category" 
+        <span
+          v-for="category in getBookCategories()"
+          :key="category"
           class="category-tag"
         >
           {{ category }}

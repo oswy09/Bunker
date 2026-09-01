@@ -8,7 +8,7 @@
         :placeholder="getPlaceholderWithEmoji()"
         class="search-input"
       />
-      
+
       <select v-model="selectedCategory" @change="handleCategoryChange" class="category-select">
         <option value="">Todas las categorías</option>
         <option value="subject:fiction">Ficción</option>
@@ -122,7 +122,7 @@ const selectSuggestion = (book: Book) => {
 
 const getPlaceholderWithEmoji = () => {
   const query = searchQuery.value.toLowerCase().trim();
-  
+
   if (query.includes('autor') || query.includes('writer') || query.includes('author')) {
     return '👤 Buscar por autor...';
   } else if (query.includes('título') || query.includes('title') || query.includes('libro') || query.includes('book')) {

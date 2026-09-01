@@ -22,7 +22,7 @@
       <div class="footer-bottom">
         <p class="footer-copyright">© 2025 Bunker de libros. Todos los derechos reservados.</p>
         <p class="footer-design">
-          Diseñado por: <a href="https://oswal.com.co/" target="_blank" class="footer-link">oswal.com.co</a>
+          Diseñado por: <a href="https://oswalstudio.com/" target="_blank" class="footer-link">oswal.com.co</a>
         </p>
       </div>
     </div>
